@@ -27,7 +27,7 @@ func renderAsPNG(table [][]string, title string, fontSize float64) ([]byte, erro
 
 	// --- Colors ---
 	bgColorHeader := color.RGBA{R: 238, G: 242, B: 249, A: 255} // Light blue-gray
-	bgColorEven := color.RGBA{R: 248, G: 249, B: 250, A: 255} // Very light gray
+	bgColorEven := color.RGBA{R: 248, G: 249, B: 250, A: 255}   // Very light gray
 	bgColorOdd := color.White
 	lineColor := color.RGBA{R: 222, G: 226, B: 230, A: 255} // Light gray
 
@@ -93,7 +93,7 @@ func renderAsPNG(table [][]string, title string, fontSize float64) ([]byte, erro
 
 	for i, row := range table {
 		rowY := y + i*lineHeight
-		
+
 		var bgColor color.Color
 		if i == 0 {
 			bgColor = bgColorHeader

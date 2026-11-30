@@ -27,7 +27,7 @@ type slackRichText struct {
 }
 
 type slackTableBlock struct {
-	Type string           `json:"type"`
+	Type string            `json:"type"`
 	Rows [][]slackRichText `json:"rows"`
 }
 

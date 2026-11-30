@@ -108,7 +108,6 @@ func matchHeaders(availableHeaders []string, patterns string, isExclusion bool) 
 	}
 }
 
-
 // parseJSON reads JSON from an io.Reader and converts it into a table structure,
 // respecting the user-defined column order with advanced wildcards.
 func parseJSON(r io.Reader, columnOrder string, excludeColumnOrder string) ([][]string, error) {
