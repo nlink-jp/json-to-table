@@ -1,6 +1,6 @@
 module github.com/nlink-jp/json-to-table
 
-go 1.27.4
+go 1.27.5
 
 require golang.org/x/image v0.46.0
 
